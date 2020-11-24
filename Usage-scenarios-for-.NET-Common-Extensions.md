@@ -1,5 +1,5 @@
 # .NET Common Extensions
-A collection of simple but useful extensions to .NET basic objects.
+A collection of simple but useful extensions to .NET basic objects
 
 # Example:
 ```csharp
